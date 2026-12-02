@@ -3,84 +3,136 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.85</title>
-            <pubDate>Fri, 02 Oct 2026 10:11:50 +0700</pubDate>
-            <sparkle:version>86</sparkle:version>
-            <sparkle:shortVersionString>0.1.85</sparkle:shortVersionString>
+            <title>0.1.86</title>
+            <pubDate>Thu, 03 Dec 2026 00:43:20 +0700</pubDate>
+            <sparkle:version>87</sparkle:version>
+            <sparkle:shortVersionString>0.1.86</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.85</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.86</h2>
 
-<p><b>Video YouTube không còn bị mờ sau khi chuyển sang H.265</b></p>
+<p><b>Chọn chất lượng ngay trên thẻ tải video</b></p>
 
-<p>Khi máy Mac không phát được định dạng gốc (AV1, VP9), Swoop chuyển video sang H.265 để mở được bằng QuickTime. Bước chuyển này vốn nén quá tay: đo bằng VMAF so với bản gốc YouTube, video 4K chỉ đạt khoảng 94 điểm, đủ để thấy lớp chi tiết nhỏ bị làm mịn. Giờ chất lượng mã hoá được nâng lên, video đạt từ 96 tới 99 điểm, gần như không phân biệt được với bản gốc. Thời gian chuyển đổi không đổi, chỉ có file lớn hơn trước, từ bằng bản gốc tới khoảng gấp đôi.</p>
+<p>Khi bắt một video, thẻ tải hiện đúng các độ phân giải mà video đó có (4K, 1440p, 1080p...) cùng lựa chọn chỉ lấy âm thanh. Trong lúc Swoop đọc danh sách, thẻ ghi "Đang tải danh sách chất lượng". Dòng tải và lịch sử cũng ghi rõ video được tải ở mức nào.</p>
 
-<p>Video HDR giữ nguyên 10-bit thay vì bị ép xuống 8-bit. Short 1080p cũng không còn phải chuyển đổi nữa: Swoop từng coi chúng là "trên 1080p" vì so theo chiều cao, nay lấy thẳng bản H.264 cùng độ phân giải mà YouTube có sẵn.</p>
+<p><b>Mức Tối đa trên YouTube ra đúng 4K</b></p>
 
-<p><b>Video dọc tải đúng độ phân giải đã chọn</b></p>
+<p>Trước đây đặt Tối đa mà video 4K vẫn ra 1080p hoặc 720p, vì nguồn Swoop hỏi đầu tiên chỉ còn trả về các mức thấp. Giờ Swoop hỏi nguồn có đủ các mức trước, nguồn cũ chỉ còn là phương án dự phòng. Chất lượng tải về theo đúng cài đặt trong app, không phụ thuộc trình duyệt đang phát mức nào.</p>
 
-<p>Ở các mức 1080p, 720p và 480p, video dọc bị tải thấp hơn nhiều so với mức đã chọn: một Short ở mức 1080p chỉ ra 480x854, ở mức 720p ra 360x640. Lý do là Swoop so theo chiều cao, mà chiều cao của video dọc lại là cạnh dài. Giờ độ phân giải tính theo cạnh ngắn, nên Shorts, Reels và TikTok ra đúng mức bạn chọn.</p>
+<p><b>Video YouTube tải nhanh hơn nhiều</b></p>
 
-<p><b>Video Facebook không còn ra file chỉ có tiếng</b></p>
+<p>Video YouTube giờ được tải bằng bộ máy nhiều kết nối của chính Swoop: tám kết nối cùng lúc, rồi ghép hình, tiếng và phụ đề lại. Đo trên một video 4K nặng 743 MB: 23 giây thay vì 85 giây. Khi cách này không dùng được, Swoop tự quay về cách cũ.</p>
 
-<p>Với một số video Facebook, Swoop không chọn được định dạng nào và phải chuyển sang tải luồng dự phòng. Luồng này có thể lại chính là luồng tiếng, vì Facebook gắn nhãn luồng tiếng giống hệt luồng hình. Giờ Swoop ghép hình với tiếng cho các video này, phân biệt đúng đâu là luồng tiếng, và khi video cần đăng nhập thì thử lại bằng phiên đăng nhập của trình duyệt trước khi phải dùng tới luồng dự phòng.</p>
+<p><b>Thanh tiến trình nói thật</b></p>
 
-<p><b>Tên file tiếng Việt hiện đúng</b></p>
+<p>Thanh tiến trình của video không còn nhảy lên 93% khi mới tải được một nửa, và không còn bật ra giữa chừng sau khi tạm dừng rồi tiếp tục. Phụ đề cũng không còn làm thanh chạy sai.</p>
 
-<p>Tệp có dấu tải từ Google Drive về thành "QuÃ  táº·ng...", cả trên thẻ bắt link lẫn khi lưu ra đĩa. Nguyên nhân là chuỗi UTF-8 trong tiêu đề HTTP bị đọc theo bảng mã Latin-1. Nay tên hiện và lưu đúng, còn tên vốn dĩ dùng Latin-1 thì vẫn giữ nguyên.</p>
+<p><b>Bắt link không làm mất file</b></p>
 
-<p><b>Widget không còn bị Dock che lúc đăng nhập</b></p>
+<p>Tiện ích giờ tạm giữ lượt tải của trình duyệt cho tới khi app nhận lời, thay vì hủy trước rồi mới hỏi. Nếu app không chạy hoặc không lấy được file, trình duyệt tải tiếp như bình thường. Các lượt tải gửi bằng form (ví dụ NAS Synology nén cả thư mục) được gửi lại đúng như trình duyệt đã gửi. Trình duyệt đặt chế độ hỏi nơi lưu (như Brave) không còn hiện hộp thoại Lưu cho file Swoop đã bắt.</p>
 
-<p>Trên máy hai màn hình, Dock có thể xuất hiện vài giây sau khi widget đã neo vào góc, và widget nằm luôn dưới Dock cho tới khi có gì đó làm nó vẽ lại. Giờ widget tự neo lại mỗi khi Dock đến hoặc đi.</p>
+<p><b>Giữ Option khi bấm để trình duyệt tự tải</b></p>
 
-<p><b>App nói rõ nó vừa tự làm gì</b></p>
+<p>Muốn một file đi theo trình duyệt thay vì Swoop, giữ phím Option lúc bấm vào link.</p>
 
-<p>Hai việc Swoop tự quyết trước nay diễn ra trong im lặng. Khi đang chuyển đổi, widget ghi rõ "Đang chuyển sang H.265" kèm dòng "Để QuickTime mở được". File tải xong mang một dòng ghi chú: "Chuyển sang H.265 cho QuickTime", hoặc "Lấy theo trình duyệt vì YouTube chặn" khi YouTube từ chối và Swoop phải lấy luồng trình duyệt đang phát. Trước đây người dùng chỉ thấy hình mềm hơn mong đợi mà không có gì để lần ra lý do.</p>
+<p><b>Chuột phải tải được ảnh, trang và âm thanh</b></p>
 
-<p><b>Menu chuột phải đúng màu hệ thống</b></p>
+<p>"Tải bằng Swoop" trên ảnh, trên trang hoặc trên trình phát âm thanh từng không làm gì cả. Giờ đã hoạt động lại.</p>
 
-<p>Các dòng menu của Swoop tự vẽ chữ nên màu lệch so với dòng gốc của macOS ngay bên cạnh, lúc nhạt hơn lúc đậm hơn. Giờ chúng dựng bằng thành phần chuẩn của hệ thống nên màu khớp.</p>
+<p><b>Nút tải trên video chọn đúng video</b></p>
+
+<p>Trên các trang phát theo từng đoạn nhỏ, nút tải có lúc gửi nhầm một đoạn thay vì cả video, hoặc không gửi gì sau khi trình duyệt nghỉ một lúc. Cả hai đã được sửa.</p>
+
+<p><b>Tải ổn định hơn</b></p>
+
+<p>Một kết nối rớt giữa chừng được xin lại ngay phần còn thiếu thay vì làm hỏng cả lượt tải. Mất Wi-Fi thì Swoop chờ rồi thử lại (5, 10, 15 giây). Kết nối xong sớm sẽ nhận bớt phần của kết nối còn nhiều việc nhất. Link playlist hoặc kênh chỉ tải video đầu tiên thay vì âm thầm tải hết rồi bỏ đi. Mục tải đang chờ được giữ lại khi thoát app. Xóa một mục tải dở thì file dở cũng được dọn. Máy không ngủ khi đang tải hoặc đang chuyển đổi.</p>
+
+<p><b>yt-dlp luôn mới</b></p>
+
+<p>Swoop kiểm tra bản yt-dlp mỗi ngày một lần và luôn dùng bản mới hơn giữa bản của hệ thống và bản của riêng nó. Trước đây một bản cũ cài bằng Homebrew có thể đảm nhận mọi lượt tải.</p>
+
+<p><b>Widget</b></p>
+
+<p>Thu gọn widget không còn làm cửa sổ nháy, và đường tiến trình không còn trồi lên chữ. Phím tắt bật tắt widget đổi thành ⌃⌥⌘D, vì ⌥⌘D là phím tắt ẩn hiện Dock của macOS. Cuộn bằng con lăn chuột mượt hơn. Có thêm mục "Tải phụ đề (vi, en)" trong Cài đặt.</p>
+
+<p><b>Cập nhật không chen ngang</b></p>
+
+<p>Khi có bản mới lúc bạn đang làm việc, Swoop chỉ đặt một dấu chấm trên icon thanh menu và thêm dòng "Có bản cập nhật", thay vì mở hộp thoại phía sau các cửa sổ khác.</p>
+
+<p><b>Bản quyền và dùng thử</b></p>
+
+<p>Nhập lại cùng một mã trên cùng máy không còn tốn thêm một lượt kích hoạt. Chỉnh lùi đồng hồ không còn cộng lại ngày dùng thử.</p>
+
+<p><b>An toàn hơn</b></p>
+
+<p>Cổng nội bộ mà tiện ích dùng để nói chuyện với app chỉ còn nghe trên chính máy này và từ chối yêu cầu đến từ trang web. File tải xong được đánh dấu kiểm dịch giống file tải bằng trình duyệt. Cookie của trình duyệt không bao giờ được gửi tới các trang hay khóa tài khoản như Instagram, Facebook.</p>
 
 <p><b>Nhớ tải lại tiện ích trình duyệt</b></p>
 
-<p>Bản này có sửa tiện ích. Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
+<p>Bản này có sửa tiện ích (0.6.90). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
 
-<h2>What's new in 0.1.85</h2>
+<h2>What's new in 0.1.86</h2>
 
-<p><b>YouTube videos no longer go soft when converted to H.265</b></p>
+<p><b>Pick the quality on the video's capture card</b></p>
 
-<p>When your Mac can't play a video's original format (AV1, VP9), Swoop converts it to H.265 so QuickTime can open it. That conversion was compressing too hard: scored with VMAF against the YouTube original, 4K video came out around 94, enough to see fine detail smoothed away. It now encodes at a higher quality and scores 96 to 99, practically indistinguishable from the source. Conversion takes exactly as long as before; the files are larger, from about the source's size up to roughly twice it.</p>
+<p>When Swoop captures a video, the card lists the resolutions that video really has (4K, 1440p, 1080p...) plus audio only. While the list is being read the card says "Loading qualities". The download row and the history say which resolution a video came down at.</p>
 
-<p>HDR video stays 10-bit instead of being cut to 8. And 1080p Shorts no longer need converting at all: Swoop used to treat them as "above 1080p" because it measured height, and now takes the H.264 version YouTube already serves at that size.</p>
+<p><b>Max on YouTube really is 4K</b></p>
 
-<p><b>Vertical videos download at the resolution you chose</b></p>
+<p>With Max selected, a 4K video could arrive at 1080p or 720p, because the source Swoop asked first now only returns the lower rungs. Swoop asks the complete source first and keeps the old one as a fallback. The quality you get follows the app's setting, whatever the browser happens to be playing.</p>
 
-<p>At 1080p, 720p and 480p, vertical videos came down far below the setting: a Short at 1080p arrived as 480x854, at 720p as 360x640. Swoop measured height, and a vertical video's height is its long side. Resolution is now judged on the short side, so Shorts, Reels and TikToks arrive at the size you picked.</p>
+<p><b>YouTube videos download much faster</b></p>
 
-<p><b>Facebook videos no longer come out sound-only</b></p>
+<p>YouTube videos now come down through Swoop's own multi-connection engine: eight connections at once, then picture, sound and subtitles are joined. Measured on one 743 MB 4K video: 23 seconds instead of 85. When this path cannot be used, Swoop falls back to the old one by itself.</p>
 
-<p>For some Facebook videos Swoop found no format it would take and fell back to a raw stream — which could turn out to be the sound track, because Facebook labels its audio exactly like its video. Swoop now merges picture and sound for these videos, tells the two tracks apart, and retries a login-walled video with your browser's session before reaching for the fallback.</p>
+<p><b>An honest progress bar</b></p>
 
-<p><b>Vietnamese filenames come through intact</b></p>
+<p>A video's bar no longer jumps to 93% with half the bytes still to come, and no longer leaps to the middle after pause and resume. Subtitle downloads no longer move it either.</p>
 
-<p>A file with accents downloaded from Google Drive arrived as "QuÃ  táº·ng…", on the capture card and on disk. The UTF-8 in the HTTP header was being read as Latin-1. Names now show and save correctly, and a name that really is Latin-1 is left alone.</p>
+<p><b>Capture that never loses a file</b></p>
 
-<p><b>The Dock no longer covers the widget at login</b></p>
+<p>The extension now holds the browser's download until the app accepts it, instead of cancelling first and asking afterwards. If the app is not running or cannot fetch the file, the browser carries on as usual. Downloads sent as a form post (a Synology NAS zipping a folder, for one) are replayed exactly as the browser sent them. A browser set to ask where to save (Brave) no longer shows its Save dialog for a file Swoop captured.</p>
 
-<p>On a two-display Mac the Dock can arrive seconds after the widget has docked into its corner, leaving the widget underneath it until something else redrew it. The widget now re-docks whenever the Dock arrives or leaves.</p>
+<p><b>Option-click leaves a download to the browser</b></p>
 
-<p><b>The app says what it just did on its own</b></p>
+<p>To let the browser keep one file, hold Option while you click the link.</p>
 
-<p>Two things Swoop decides for you used to happen in silence. While converting, the widget now says "Converting to H.265" over "So QuickTime can play it". A finished file carries a one-line note: "Converted to H.265 for QuickTime", or "Browser's quality - YouTube blocked" when YouTube turned Swoop away and it downloaded the stream your browser was playing. Until now you only saw a picture softer than you expected, with nothing to connect it to.</p>
+<p><b>Right-click works on images, pages and audio</b></p>
 
-<p><b>The right-click menu matches the system's colours</b></p>
+<p>"Download with Swoop" on an image, a page or an audio player used to do nothing. It works again.</p>
 
-<p>Swoop's own menu rows drew their text by hand, so their colour sat off from the macOS rows beside them, sometimes fainter and sometimes heavier. They are built from standard system pieces now, and match.</p>
+<p><b>The on-video button picks the right video</b></p>
+
+<p>On sites that stream in small segments, the button could send one segment instead of the video, or nothing at all after the browser had been idle. Both are fixed.</p>
+
+<p><b>Steadier downloads</b></p>
+
+<p>A connection that drops mid-transfer asks again for what is missing instead of failing the download. After a Wi-Fi drop Swoop waits and retries (5, 10, 15 seconds). A connection that finishes early takes over part of the busiest one. A playlist or channel link downloads its first video instead of quietly fetching all of them and discarding the rest. Queued downloads survive quitting. Removing an unfinished download removes its partial file. The Mac stays awake while anything downloads or converts.</p>
+
+<p><b>yt-dlp stays current</b></p>
+
+<p>Swoop checks yt-dlp once a day and runs the newer of the system's copy and its own. Until now an old Homebrew copy could end up doing every download.</p>
+
+<p><b>Widget</b></p>
+
+<p>Collapsing the widget no longer makes the window blink, and the progress line no longer rises into the text. The widget shortcut is now ⌃⌥⌘D, because ⌥⌘D is macOS's own Dock hiding shortcut. Mouse-wheel scrolling glides. Settings gains "Download subtitles (vi, en)".</p>
+
+<p><b>Updates that do not interrupt</b></p>
+
+<p>When an update is found while you are working, Swoop puts a dot on its menu-bar icon and adds an "Update Available" row, instead of opening an alert behind your other windows.</p>
+
+<p><b>License and trial</b></p>
+
+<p>Entering the same key again on the same Mac no longer uses another activation. Winding the clock back no longer hands trial days back.</p>
+
+<p><b>Safer</b></p>
+
+<p>The local port the extension uses to talk to the app listens on this Mac only and refuses requests coming from web pages. Finished files are quarantined like browser downloads. The browser's cookies are never sent to sites that lock accounts, such as Instagram and Facebook.</p>
 
 <p><b>Reload the browser extension</b></p>
 
-<p>This release changes the extension. After updating, click the Swoop icon in your browser and press Reload — without it the extension keeps running the old build.</p>
+<p>This release changes the extension (0.6.90). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.85.dmg" length="3867977" type="application/octet-stream" sparkle:edSignature="ATh+QpEyS6bVy+iio4Gj3tviMszapko2C/Kb/bdTSniDLEyQ+3m2bxwR7EKzIYIYIlHTazjbimUqE6kHUW5wAw=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.86.dmg" length="6864538" type="application/octet-stream" sparkle:edSignature="qVJB1Cgqpubmp27jFgJLmtLkPqAqAgS15NE5MzCrwhYvQdaJXj3i0I9Yhm31Yg3sKXSGYzyxN4drAFGJmdYvCQ=="/>
         </item>
     </channel>
 </rss>
