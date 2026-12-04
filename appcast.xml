@@ -3,48 +3,48 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.87</title>
-            <pubDate>Thu, 03 Dec 2026 13:10:30 +0700</pubDate>
-            <sparkle:version>88</sparkle:version>
-            <sparkle:shortVersionString>0.1.87</sparkle:shortVersionString>
+            <title>0.1.88</title>
+            <pubDate>Fri, 04 Dec 2026 14:50:35 +0700</pubDate>
+            <sparkle:version>89</sparkle:version>
+            <sparkle:shortVersionString>0.1.88</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.87</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.88</h2>
 
-<p><b>Nút tải trên video được làm mới</b></p>
+<p><b>Danh sách chất lượng video hiện nhanh hơn nhiều</b></p>
 
-<p>Nút cao hơn, có biểu tượng và giống nhau trên mọi trình duyệt. Khi bấm, nút đổi từ Tải về sang Đang gửi rồi Đã gửi, và giữ chữ Đã gửi trong 4 giây. Đưa chuột ra khỏi video thì nút mờ dần rồi ẩn. Chuột lướt qua nút có thêm hiệu ứng.</p>
+<p>Trước đây có thể phải chờ hơn 20 giây mới thấy các mức chất lượng. Giờ chỉ còn khoảng 4 giây.</p>
 
-<p><b>Thẻ tải video luôn có sẵn các mức chất lượng</b></p>
+<p><b>Nút trên video gọn lại</b></p>
 
-<p>Thẻ luôn hiện 4K, 1440p, 1080p, 720p và 480p. Mức mà video không có thì mờ đi và không bấm được. Dung lượng của mức đang chọn hiện ngay sau tên video. Nút hủy giờ là dấu x có nền tròn, dễ bấm hơn.</p>
+<p>Nút tải trên video nhỏ lại như cỡ cũ và cách góc video một khoảng vừa phải.</p>
 
-<p><b>Widget chuyển thẻ mượt hơn</b></p>
+<p><b>Báo rõ định dạng không phát được</b></p>
 
-<p>Khi đổi giữa các thẻ (rảnh, bắt link, đang tải, xong), khung co giãn liền mạch thay vì nhảy. Nhấn Xem tất cả mục tải thì danh sách mở ra ngay, không còn khựng.</p>
+<p>Khi video dùng định dạng mà máy không phát được, Swoop ghi rõ tên định dạng (AV1, VP9 hoặc VP8).</p>
 
 <p><b>Nhớ tải lại tiện ích trình duyệt</b></p>
 
-<p>Bản này có sửa tiện ích (0.6.97). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
+<p>Bản này có sửa tiện ích (0.6.99). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
 
-<h2>What's new in 0.1.87</h2>
+<h2>What's new in 0.1.88</h2>
 
-<p><b>A new button on videos</b></p>
+<p><b>The video quality list shows up much faster</b></p>
 
-<p>The button is taller, has an icon and looks the same in every browser. Click it and it goes from Download to Sending to Sent, and Sent stays for 4 seconds. Move the pointer off the video and the button fades away. Hovering it has new effects.</p>
+<p>It used to take over 20 seconds to list the quality levels. Now it takes about 4.</p>
 
-<p><b>The video card always shows the quality levels</b></p>
+<p><b>A smaller button on videos</b></p>
 
-<p>The card always lists 4K, 1440p, 1080p, 720p and 480p. Levels the video does not have are faded and cannot be clicked. The size of the chosen level is shown after the title. Cancel is now a cross in a round button, easier to hit.</p>
+<p>The download button on videos is back to its old size and sits a comfortable distance from the corner.</p>
 
-<p><b>Smoother card changes in the widget</b></p>
+<p><b>Clearer note for unplayable formats</b></p>
 
-<p>When the widget switches between cards (idle, captured link, downloading, done), its frame resizes in one motion instead of jumping. View all downloads opens the list at once, without a hitch.</p>
+<p>When a video uses a format your Mac cannot play, Swoop names it (AV1, VP9 or VP8).</p>
 
 <p><b>Reload the browser extension</b></p>
 
-<p>This release changes the extension (0.6.97). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
+<p>This release changes the extension (0.6.99). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.87.dmg" length="6994074" type="application/octet-stream" sparkle:edSignature="HvcYrmKAnQL48ghQNTnySan8zrr5tUMJWzGn4jMyMKmSLU4HzbRBMleUuNbg0eOMIPrfRC7+6pK2U3b4uvs5Ag=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.88.dmg" length="6998115" type="application/octet-stream" sparkle:edSignature="mvFJwQQkvvc7Xwyf5d/7bW2bMVaaKYZMSeYjFsSpw0RVy4EhSfUilW/DNDdJl+imvXuTl2LF5X264uIdBk5ODw=="/>
         </item>
     </channel>
 </rss>
