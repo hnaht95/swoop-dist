@@ -3,48 +3,48 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.88</title>
-            <pubDate>Fri, 04 Dec 2026 14:50:35 +0700</pubDate>
-            <sparkle:version>89</sparkle:version>
-            <sparkle:shortVersionString>0.1.88</sparkle:shortVersionString>
+            <title>0.1.89</title>
+            <pubDate>Sat, 05 Dec 2026 09:20:58 +0700</pubDate>
+            <sparkle:version>90</sparkle:version>
+            <sparkle:shortVersionString>0.1.89</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.88</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.89</h2>
 
-<p><b>Danh sách chất lượng video hiện nhanh hơn nhiều</b></p>
+<p><b>Facebook: tải đúng video bạn bấm</b></p>
 
-<p>Trước đây có thể phải chờ hơn 20 giây mới thấy các mức chất lượng. Giờ chỉ còn khoảng 4 giây.</p>
+<p>Trên bảng tin, bấm tải một video chưa phát không còn tải nhầm video bên cạnh. Swoop lấy theo link riêng của bài viết. Nếu không có link riêng, nút sẽ nhắc bạn phát video trước.</p>
 
-<p><b>Nút trên video gọn lại</b></p>
+<p><b>Facebook: file nhỏ hơn, mở được ngay</b></p>
 
-<p>Nút tải trên video nhỏ lại như cỡ cũ và cách góc video một khoảng vừa phải.</p>
+<p>Swoop ưu tiên file H.264 mà Facebook có sẵn, nên phần lớn video không cần đổi định dạng và nhẹ hơn nhiều. Ví dụ một reel chỉ còn 5,1 MB thay vì 15,5 MB.</p>
 
-<p><b>Báo rõ định dạng không phát được</b></p>
+<p><b>Video đến 1080p luôn mở được</b></p>
 
-<p>Khi video dùng định dạng mà máy không phát được, Swoop ghi rõ tên định dạng (AV1, VP9 hoặc VP8).</p>
+<p>Video đến 1080p mà máy không phát được sẽ luôn được đổi sang định dạng mở được, thường chỉ mất vài giây. Tùy chọn đổi định dạng trong menu giờ chỉ áp dụng cho video 2K và 4K. Sau khi đổi, ghi chú báo rõ đã đổi từ định dạng nào, ví dụ "Đã đổi AV1 → H.265 để mở được".</p>
 
 <p><b>Nhớ tải lại tiện ích trình duyệt</b></p>
 
-<p>Bản này có sửa tiện ích (0.6.99). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
+<p>Bản này có sửa tiện ích (0.6.100). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
 
-<h2>What's new in 0.1.88</h2>
+<h2>What's new in 0.1.89</h2>
 
-<p><b>The video quality list shows up much faster</b></p>
+<p><b>Facebook: the video you click is the one you get</b></p>
 
-<p>It used to take over 20 seconds to list the quality levels. Now it takes about 4.</p>
+<p>In the feed, downloading a video that has not played no longer grabs the one next to it. Swoop uses the post's own link. If there is none, the button asks you to play the video first.</p>
 
-<p><b>A smaller button on videos</b></p>
+<p><b>Facebook: smaller files that open right away</b></p>
 
-<p>The download button on videos is back to its old size and sits a comfortable distance from the corner.</p>
+<p>Swoop now prefers the H.264 file Facebook already has, so most videos need no conversion and come out much smaller. A reel, for example, is 5.1 MB instead of 15.5 MB.</p>
 
-<p><b>Clearer note for unplayable formats</b></p>
+<p><b>Videos up to 1080p always open</b></p>
 
-<p>When a video uses a format your Mac cannot play, Swoop names it (AV1, VP9 or VP8).</p>
+<p>A video up to 1080p that your Mac cannot play is always converted to a format it can, usually in a few seconds. The convert option in the menu now covers only 2K and 4K. After a conversion, the note says what it converted from, for example "Converted AV1 → H.265 to play on this Mac".</p>
 
 <p><b>Reload the browser extension</b></p>
 
-<p>This release changes the extension (0.6.99). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
+<p>This release changes the extension (0.6.100). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.88.dmg" length="6998115" type="application/octet-stream" sparkle:edSignature="mvFJwQQkvvc7Xwyf5d/7bW2bMVaaKYZMSeYjFsSpw0RVy4EhSfUilW/DNDdJl+imvXuTl2LF5X264uIdBk5ODw=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.89.dmg" length="7011364" type="application/octet-stream" sparkle:edSignature="qGaucdx/xevG54EG9s9GaqN5VrbjueK7KY9KNq0ZSVzZcujem370j2cpBMfVR12xQ4+tAmMpWA2jZlxBiG7eAg=="/>
         </item>
     </channel>
 </rss>
