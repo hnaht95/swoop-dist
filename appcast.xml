@@ -3,48 +3,64 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.89</title>
-            <pubDate>Sat, 05 Dec 2026 09:20:58 +0700</pubDate>
-            <sparkle:version>90</sparkle:version>
-            <sparkle:shortVersionString>0.1.89</sparkle:shortVersionString>
+            <title>0.1.90</title>
+            <pubDate>Sat, 05 Dec 2026 18:56:38 +0700</pubDate>
+            <sparkle:version>91</sparkle:version>
+            <sparkle:shortVersionString>0.1.90</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.89</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.90</h2>
 
-<p><b>Facebook: tải đúng video bạn bấm</b></p>
+<p><b>Loại trừ trang web</b></p>
 
-<p>Trên bảng tin, bấm tải một video chưa phát không còn tải nhầm video bên cạnh. Swoop lấy theo link riêng của bài viết. Nếu không có link riêng, nút sẽ nhắc bạn phát video trước.</p>
+<p>Trong popup của tiện ích, trang bạn đang mở hiện sẵn kèm nút Loại trừ, bấm một lần là xong. Bạn cũng có thể gõ thêm trang hoặc bỏ trang khỏi danh sách. Trên các trang này, Swoop để trình duyệt tự tải và không hiện nút trên video. Chuột phải chọn Download with Swoop vẫn dùng được.</p>
 
-<p><b>Facebook: file nhỏ hơn, mở được ngay</b></p>
+<p><b>Tự ẩn khi tải xong</b></p>
 
-<p>Swoop ưu tiên file H.264 mà Facebook có sẵn, nên phần lớn video không cần đổi định dạng và nhẹ hơn nhiều. Ví dụ một reel chỉ còn 5,1 MB thay vì 15,5 MB.</p>
+<p>Khoảng 7 giây sau khi mọi lượt tải xong, widget tự ẩn và icon trên menubar hiện dấu tích. Bấm vào icon để mở thẳng danh sách lịch sử. Widget không tự ẩn khi bạn đang trỏ chuột vào, khi có lượt tải lỗi, hoặc khi bạn tự mở nó. Tắt trong Cài đặt, mục "Tự ẩn widget khi tải xong".</p>
 
-<p><b>Video đến 1080p luôn mở được</b></p>
+<p><b>Icon mới trên menubar và trình duyệt</b></p>
 
-<p>Video đến 1080p mà máy không phát được sẽ luôn được đổi sang định dạng mở được, thường chỉ mất vài giây. Tùy chọn đổi định dạng trong menu giờ chỉ áp dụng cho video 2K và 4K. Sau khi đổi, ghi chú báo rõ đã đổi từ định dạng nào, ví dụ "Đã đổi AV1 → H.265 để mở được".</p>
+<p>Icon giờ là logo của Swoop. Trên menubar có dấu tích khi có file vừa tải xong, dấu chấm than khi một lượt tải bị lỗi lúc widget đang ẩn, và mũi tên lên khi có bản cập nhật.</p>
+
+<p><b>Facebook và Instagram: chỉ còn Video hoặc âm thanh</b></p>
+
+<p>Swoop không đọc trước các trang này để tránh bị khoá tài khoản, nên không biết video có những mức chất lượng nào. Thẻ tải giờ chỉ còn Video và MP3 thay vì các mức có thể không có thật.</p>
+
+<p><b>Phát video là nút quay lại Tải</b></p>
+
+<p>Khi nút nhắc "Hãy phát video trước", bạn chỉ cần phát video đó, nút đổi lại thành Tải ngay.</p>
 
 <p><b>Nhớ tải lại tiện ích trình duyệt</b></p>
 
-<p>Bản này có sửa tiện ích (0.6.100). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
+<p>Bản này có sửa tiện ích (0.6.106). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
 
-<h2>What's new in 0.1.89</h2>
+<h2>What's new in 0.1.90</h2>
 
-<p><b>Facebook: the video you click is the one you get</b></p>
+<p><b>Exclude websites</b></p>
 
-<p>In the feed, downloading a video that has not played no longer grabs the one next to it. Swoop uses the post's own link. If there is none, the button asks you to play the video first.</p>
+<p>The extension popup now shows the page you are on with an Exclude button: one click and you are done. You can also type a site in or remove one from the list. On these sites Swoop leaves downloads to the browser and hides the video button. Right-click Download with Swoop still works.</p>
 
-<p><b>Facebook: smaller files that open right away</b></p>
+<p><b>Hides itself when downloads finish</b></p>
 
-<p>Swoop now prefers the H.264 file Facebook already has, so most videos need no conversion and come out much smaller. A reel, for example, is 5.1 MB instead of 15.5 MB.</p>
+<p>About 7 seconds after everything finishes, the widget hides and the menu-bar icon shows a tick. Click the icon to open straight onto your download history. The widget stays while your pointer is on it, when a download failed, or when you opened it yourself. Turn it off in Settings, "Hide the widget when downloads finish".</p>
 
-<p><b>Videos up to 1080p always open</b></p>
+<p><b>New icon in the menu bar and the browser</b></p>
 
-<p>A video up to 1080p that your Mac cannot play is always converted to a format it can, usually in a few seconds. The convert option in the menu now covers only 2K and 4K. After a conversion, the note says what it converted from, for example "Converted AV1 → H.265 to play on this Mac".</p>
+<p>The icon is now the Swoop logo. In the menu bar it shows a tick when a file just finished, an exclamation mark when a download failed while the widget was hidden, and an up arrow when an update is available.</p>
+
+<p><b>Facebook and Instagram: Video or audio only</b></p>
+
+<p>Swoop does not read these pages ahead, to keep your account from being locked, so it cannot know which qualities a video has. The card now offers just Video and MP3 instead of sizes that may not exist.</p>
+
+<p><b>Playing the video brings the button back</b></p>
+
+<p>When the button says "Play the video first", just play it and the button goes back to Download at once.</p>
 
 <p><b>Reload the browser extension</b></p>
 
-<p>This release changes the extension (0.6.100). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
+<p>This release changes the extension (0.6.106). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.89.dmg" length="7011364" type="application/octet-stream" sparkle:edSignature="qGaucdx/xevG54EG9s9GaqN5VrbjueK7KY9KNq0ZSVzZcujem370j2cpBMfVR12xQ4+tAmMpWA2jZlxBiG7eAg=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.90.dmg" length="7057660" type="application/octet-stream" sparkle:edSignature="H2lK0vkGNGtNmrd2sb8yqzT+YfYsDeKKb8h2rzNMUPCd5u1fgOJUaEjUEaNtL9K2C/IK8HI46YNNM+JxLIFcCw=="/>
         </item>
     </channel>
 </rss>
