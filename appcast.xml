@@ -3,64 +3,40 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.90</title>
-            <pubDate>Sat, 05 Dec 2026 18:56:38 +0700</pubDate>
-            <sparkle:version>91</sparkle:version>
-            <sparkle:shortVersionString>0.1.90</sparkle:shortVersionString>
+            <title>0.1.91</title>
+            <pubDate>Mon, 07 Dec 2026 21:06:12 +0700</pubDate>
+            <sparkle:version>92</sparkle:version>
+            <sparkle:shortVersionString>0.1.91</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.90</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.91</h2>
 
-<p><b>Loại trừ trang web</b></p>
+<p><b>Icon menubar gọn và rõ hơn</b></p>
 
-<p>Trong popup của tiện ích, trang bạn đang mở hiện sẵn kèm nút Loại trừ, bấm một lần là xong. Bạn cũng có thể gõ thêm trang hoặc bỏ trang khỏi danh sách. Trên các trang này, Swoop để trình duyệt tự tải và không hiện nút trên video. Chuột phải chọn Download with Swoop vẫn dùng được.</p>
+<p>Hình tròn bên phải của icon giờ trong suốt. Khi có tin mới, mũi tên được thay bằng một dấu nằm giữa hình tròn đó: dấu tích khi tải xong, mũi tên lên khi có bản cập nhật, dấu chấm than khi một lượt tải bị lỗi. Các dấu có nét dày bằng mũi tên của logo.</p>
 
-<p><b>Tự ẩn khi tải xong</b></p>
+<p><b>Dấu tích hiện ngay khi tải xong</b></p>
 
-<p>Khoảng 7 giây sau khi mọi lượt tải xong, widget tự ẩn và icon trên menubar hiện dấu tích. Bấm vào icon để mở thẳng danh sách lịch sử. Widget không tự ẩn khi bạn đang trỏ chuột vào, khi có lượt tải lỗi, hoặc khi bạn tự mở nó. Tắt trong Cài đặt, mục "Tự ẩn widget khi tải xong".</p>
+<p>Dấu tích hiện ngay lúc file tải xong, không còn phải đợi widget tự ẩn. Bấm vào icon thì icon trở về như cũ.</p>
 
-<p><b>Icon mới trên menubar và trình duyệt</b></p>
+<p><b>Chuyển icon mượt hơn</b></p>
 
-<p>Icon giờ là logo của Swoop. Trên menubar có dấu tích khi có file vừa tải xong, dấu chấm than khi một lượt tải bị lỗi lúc widget đang ẩn, và mũi tên lên khi có bản cập nhật.</p>
+<p>Icon mờ dần sang trạng thái mới thay vì đổi đột ngột. Nếu bạn bật Giảm chuyển động trong Cài đặt hệ thống, icon đổi ngay.</p>
 
-<p><b>Facebook và Instagram: chỉ còn Video hoặc âm thanh</b></p>
+<h2>What's new in 0.1.91</h2>
 
-<p>Swoop không đọc trước các trang này để tránh bị khoá tài khoản, nên không biết video có những mức chất lượng nào. Thẻ tải giờ chỉ còn Video và MP3 thay vì các mức có thể không có thật.</p>
+<p><b>A cleaner menu-bar icon</b></p>
 
-<p><b>Phát video là nút quay lại Tải</b></p>
+<p>The icon's right disc is now see-through. When there is news, the arrow gives way to a sign in the middle of that disc: a tick when a download finishes, an up arrow when an update is available, an exclamation mark when a download failed. Each sign is as thick as the logo's arrow.</p>
 
-<p>Khi nút nhắc "Hãy phát video trước", bạn chỉ cần phát video đó, nút đổi lại thành Tải ngay.</p>
+<p><b>The tick shows as soon as a download finishes</b></p>
 
-<p><b>Nhớ tải lại tiện ích trình duyệt</b></p>
+<p>The tick now appears the moment a file finishes, without waiting for the widget to hide. Click the icon and it goes back to normal.</p>
 
-<p>Bản này có sửa tiện ích (0.6.106). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
+<p><b>Smoother icon changes</b></p>
 
-<h2>What's new in 0.1.90</h2>
-
-<p><b>Exclude websites</b></p>
-
-<p>The extension popup now shows the page you are on with an Exclude button: one click and you are done. You can also type a site in or remove one from the list. On these sites Swoop leaves downloads to the browser and hides the video button. Right-click Download with Swoop still works.</p>
-
-<p><b>Hides itself when downloads finish</b></p>
-
-<p>About 7 seconds after everything finishes, the widget hides and the menu-bar icon shows a tick. Click the icon to open straight onto your download history. The widget stays while your pointer is on it, when a download failed, or when you opened it yourself. Turn it off in Settings, "Hide the widget when downloads finish".</p>
-
-<p><b>New icon in the menu bar and the browser</b></p>
-
-<p>The icon is now the Swoop logo. In the menu bar it shows a tick when a file just finished, an exclamation mark when a download failed while the widget was hidden, and an up arrow when an update is available.</p>
-
-<p><b>Facebook and Instagram: Video or audio only</b></p>
-
-<p>Swoop does not read these pages ahead, to keep your account from being locked, so it cannot know which qualities a video has. The card now offers just Video and MP3 instead of sizes that may not exist.</p>
-
-<p><b>Playing the video brings the button back</b></p>
-
-<p>When the button says "Play the video first", just play it and the button goes back to Download at once.</p>
-
-<p><b>Reload the browser extension</b></p>
-
-<p>This release changes the extension (0.6.106). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
+<p>The icon fades into its new state instead of jumping. With Reduce Motion turned on in System Settings, it changes at once.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.90.dmg" length="7057660" type="application/octet-stream" sparkle:edSignature="H2lK0vkGNGtNmrd2sb8yqzT+YfYsDeKKb8h2rzNMUPCd5u1fgOJUaEjUEaNtL9K2C/IK8HI46YNNM+JxLIFcCw=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.91.dmg" length="7058183" type="application/octet-stream" sparkle:edSignature="ItkoctzxKtsidYuaor6iKZ5LfxNHDTxqveHq4+PGFLg5i2CvyQMSi/vzOGw6NXMVAr/Q4fG3TgyyfRDocfySAg=="/>
         </item>
     </channel>
 </rss>
