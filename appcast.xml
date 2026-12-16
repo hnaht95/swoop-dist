@@ -3,40 +3,32 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.91</title>
-            <pubDate>Mon, 07 Dec 2026 21:06:12 +0700</pubDate>
-            <sparkle:version>92</sparkle:version>
-            <sparkle:shortVersionString>0.1.91</sparkle:shortVersionString>
+            <title>0.1.92</title>
+            <pubDate>Wed, 16 Dec 2026 09:50:41 +0700</pubDate>
+            <sparkle:version>93</sparkle:version>
+            <sparkle:shortVersionString>0.1.92</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.91</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.92</h2>
 
-<p><b>Icon menubar gọn và rõ hơn</b></p>
+<p><b>Thời gian trong lịch sử luôn đúng</b></p>
 
-<p>Hình tròn bên phải của icon giờ trong suốt. Khi có tin mới, mũi tên được thay bằng một dấu nằm giữa hình tròn đó: dấu tích khi tải xong, mũi tên lên khi có bản cập nhật, dấu chấm than khi một lượt tải bị lỗi. Các dấu có nét dày bằng mũi tên của logo.</p>
+<p>Trước đây, nếu widget ẩn lâu rồi mới mở lại, danh sách lịch sử có thể vẫn ghi "8 giây trước" cho file tải từ hôm qua, đến khi bạn rê chuột vào mới đúng. Giờ thời gian đúng ngay khi widget hiện lên và tự cập nhật khi widget đang mở.</p>
 
-<p><b>Dấu tích hiện ngay khi tải xong</b></p>
+<p><b>Dấu trên icon menubar gọn hơn</b></p>
 
-<p>Dấu tích hiện ngay lúc file tải xong, không còn phải đợi widget tự ẩn. Bấm vào icon thì icon trở về như cũ.</p>
+<p>Dấu tích, mũi tên cập nhật và dấu chấm than nhỏ và mảnh hơn một chút, vẫn nằm giữa hình tròn.</p>
 
-<p><b>Chuyển icon mượt hơn</b></p>
+<h2>What's new in 0.1.92</h2>
 
-<p>Icon mờ dần sang trạng thái mới thay vì đổi đột ngột. Nếu bạn bật Giảm chuyển động trong Cài đặt hệ thống, icon đổi ngay.</p>
+<p><b>History times are always right</b></p>
 
-<h2>What's new in 0.1.91</h2>
+<p>If the widget stayed hidden for a long time, the history list could still say "8s ago" for a file from yesterday until you moved the pointer over it. Times are now right the moment the widget shows, and keep up while it stays open.</p>
 
-<p><b>A cleaner menu-bar icon</b></p>
+<p><b>Neater signs on the menu-bar icon</b></p>
 
-<p>The icon's right disc is now see-through. When there is news, the arrow gives way to a sign in the middle of that disc: a tick when a download finishes, an up arrow when an update is available, an exclamation mark when a download failed. Each sign is as thick as the logo's arrow.</p>
-
-<p><b>The tick shows as soon as a download finishes</b></p>
-
-<p>The tick now appears the moment a file finishes, without waiting for the widget to hide. Click the icon and it goes back to normal.</p>
-
-<p><b>Smoother icon changes</b></p>
-
-<p>The icon fades into its new state instead of jumping. With Reduce Motion turned on in System Settings, it changes at once.</p>
+<p>The tick, the update arrow and the exclamation mark are a little smaller and finer, still centred in the disc.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.91.dmg" length="7058183" type="application/octet-stream" sparkle:edSignature="ItkoctzxKtsidYuaor6iKZ5LfxNHDTxqveHq4+PGFLg5i2CvyQMSi/vzOGw6NXMVAr/Q4fG3TgyyfRDocfySAg=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.92.dmg" length="7058740" type="application/octet-stream" sparkle:edSignature="ZRxkuPF0Tw2fMTPcUBj1wNTTgfn1FNQNQXjLKbFXYWixJhaY0/aY1APIkFwy3yDeqcwKWiM0AtUiWGJlJBnVCg=="/>
         </item>
     </channel>
 </rss>
