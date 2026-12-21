@@ -3,32 +3,56 @@
     <channel>
         <title>Swoop</title>
         <item>
-            <title>0.1.93</title>
-            <pubDate>Wed, 16 Dec 2026 21:55:04 +0700</pubDate>
-            <sparkle:version>94</sparkle:version>
-            <sparkle:shortVersionString>0.1.93</sparkle:shortVersionString>
+            <title>0.1.94</title>
+            <pubDate>Mon, 21 Dec 2026 16:16:37 +0700</pubDate>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>0.1.94</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Có gì mới trong 0.1.93</h2>
+            <description><![CDATA[<h2>Có gì mới trong 0.1.94</h2>
 
-<p><b>Giao diện gọn và dịu hơn</b></p>
+<p><b>Báo rõ khi dán link sai</b></p>
 
-<p>Nền ở chế độ tối giờ là xám trung tính, không còn ánh xanh. Vùng danh sách được bo góc khớp với từng dòng, và đường kẻ phía trên danh sách đã được bỏ đi.</p>
+<p>Dán một đoạn không phải link, ô nhập không còn bị xoá trắng nữa mà hiện dòng "Link không hợp lệ" để bạn biết.</p>
 
-<p><b>Nút nhỏ gọn hơn, vẫn dễ bấm</b></p>
+<p><b>Tải file chắc chắn hơn</b></p>
 
-<p>Các nút trên đầu thẻ nhỏ lại một chút nhưng vùng bấm giữ nguyên. Nút mở thư mục giờ là biểu tượng tô kín, nhỏ hơn. Hai nút Hủy và Xóa có nền bo tròn khi rê chuột, chữ mảnh hơn.</p>
+<p>Nếu file trên server bị thay trong lúc bạn tạm dừng, Swoop báo cho bạn và tải lại từ đầu, không ghép hai bản khác nhau thành một file hỏng. Ổ đĩa đầy giữa chừng không còn làm kẹt lượt tải. Khi ghép hình và tiếng, Swoop không bao giờ ghi đè lên file đã có sẵn.</p>
 
-<h2>What's new in 0.1.93</h2>
+<p><b>An toàn hơn</b></p>
 
-<p><b>A cleaner, calmer look</b></p>
+<p>Cookie đăng nhập không còn bị gửi kèm sang trang web khác khi link chuyển hướng. Trang web không thể mượn Swoop truy cập vào chính máy bạn. Chỉ tiện ích Swoop của bạn được gửi link tải; tiện ích lạ sẽ bị từ chối và Swoop hỏi bạn một lần.</p>
 
-<p>In dark mode the background is now a neutral grey with no blue tint. The list area has rounded corners that match its rows, and the line above the list is gone.</p>
+<p><b>Hướng dẫn cài tiện ích dễ theo dõi hơn</b></p>
 
-<p><b>Smaller buttons, just as easy to hit</b></p>
+<p>Cuối cửa sổ hướng dẫn có dòng báo đang chờ trình duyệt, và báo đã kết nối khi xong.</p>
 
-<p>The buttons at the top of the card are a little smaller, with the same click area. The open-folder button is now a smaller filled icon. Cancel and Clear get a rounded background on hover and lighter text.</p>
+<p><b>Nhớ tải lại tiện ích trình duyệt</b></p>
+
+<p>Bản này có sửa tiện ích (0.6.107). Sau khi cập nhật app, bấm vào icon Swoop trên trình duyệt rồi bấm Tải lại. Không có bước này thì tiện ích vẫn chạy bản cũ.</p>
+
+<h2>What's new in 0.1.94</h2>
+
+<p><b>A clear message for a bad link</b></p>
+
+<p>Paste something that isn't a link and the field no longer just clears: it says "Not a valid link" so you know what happened.</p>
+
+<p><b>More reliable downloads</b></p>
+
+<p>If the file on the server is replaced while a download is paused, Swoop tells you and starts it over, instead of joining two different versions into one broken file. A full disk mid-download no longer leaves it stuck. When joining video and audio, Swoop never overwrites a file that is already there.</p>
+
+<p><b>Safer</b></p>
+
+<p>Your sign-in cookies are no longer sent along to another site when a link redirects. A web page can't use Swoop to reach your own Mac. Only your Swoop extension can send downloads; an unknown extension is turned away and Swoop asks you once.</p>
+
+<p><b>An easier extension setup guide</b></p>
+
+<p>The guide now shows that it is waiting for your browser, and when the browser has connected.</p>
+
+<p><b>Reload the browser extension</b></p>
+
+<p>This release changes the extension (0.6.107). After updating, click the Swoop icon in your browser and press Reload. Without it the extension keeps running the old build.</p>
 ]]></description>
-            <enclosure url="https://swoop.io.vn/Swoop-0.1.93.dmg" length="7058043" type="application/octet-stream" sparkle:edSignature="3HUhzSzwdTGsEWAr8igbsWms4qn67iaJDC9stbLxJ3F8wq5we5dDY/QKxLA+eO9FBkpit84d3zyLWFHthOFoAQ=="/>
+            <enclosure url="https://swoop.io.vn/Swoop-0.1.94.dmg" length="7200303" type="application/octet-stream" sparkle:edSignature="7fmM8G6wos0I7uLVN5HjdgTlin7btK4QEoaxJy6owTC/eGifzrbvOkoGdsKU7weKD+Uc3hWigzHYwDAdS5gcBg=="/>
         </item>
     </channel>
 </rss>
